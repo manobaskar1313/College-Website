@@ -336,7 +336,19 @@ const staffData = [
     role: "Assistant Professor",
     dept: "IT / AI",
     img: "degree-pics/Amreen Kazi.jpg",
+    expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "amreen.html"
+
+  },
+
+  {
+    name: "Udaya Selvan Nadar",
+    role: "Lecturer",
+    dept: "IT / AI",
+    img: "degree-pics/Udaya Nadar.jpeg",
+    expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
+    link: ""
+
   },
 
   {
