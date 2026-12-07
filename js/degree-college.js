@@ -296,6 +296,8 @@ const staffData = [
     role: "Assistant Professor",
     dept: "IT / AI",
     img: "degree-pics/Mamta Dayanand Pandey.jpg",
+    experience:"11 Years",
+    expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "mamta.html"
   },
 
@@ -308,10 +310,12 @@ const staffData = [
   },
 
   {
-    name: "Mr. Brijesh Goud",
+    name: "Mr. Brijesh Shivkumar Goud",
     role: "Assistant Professor",
     dept: "IT / AI",
     img: "degree-pics/Brijesh Goud.jpg",
+    experience:"3 Years",
+    expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "brijesh.html"
   },
 
