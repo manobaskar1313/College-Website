@@ -19,6 +19,7 @@ const staffData = [
   {
     name: "Dr. CS Charul Yogesh Patel",
     role: "Assistant Professor",
+    qualification: "Ph.D (Comm), FCS, MCom, SET" ,
     dept: "Accountancy",
     img: "degree-pics/charul patel.jpg",
     link: "charul.html",
@@ -58,7 +59,7 @@ const staffData = [
     name: "Dr. Suraj Kumar Dubey",
     role: "Assistant Professor",
     dept: "Accounting & Finance",
-    qualification:"M.Com, M.A (Business Economics),  M.Phil(Commerce), NET (UGC) (Commerce), MH- SET (Commerce) Ph.D.(Commerce) 11 Years of Experience",
+    qualification:"M.Com, M.A (Business Economics),  M.Phil(Commerce), NET (UGC) (Commerce), MH- SET (Commerce) Ph.D.(Commerce)",
     experience:"1 Year",
     expertise:"Accountancy, Taxation, Management, Finance",
     img: "degree-pics/suraj kumar.png",
@@ -161,11 +162,11 @@ const staffData = [
   },
 
   {
-    name: "Mrs. Vidhi Mehta",
+    name: "Mrs. Vidhi Vishal Mehta",
     role: "Assistant Professor",
     dept: "BACHELOR OF MANAGEMENT STUDIES (BMS)",
     img: "degree-pics/vidhi mehta.jpg",
-    qualification:"MCOM, NET (UGC), MA (Public Administration) 6 Years of Experience",
+    qualification:"MCOM, NET (UGC), MA (Public Administration)",
     experience:"3 Years",
     expertise:"Management, Marketing, Indian Knowledge System",
     link: "vidhi.html"
@@ -192,6 +193,8 @@ const staffData = [
     role: "Assistant Professor ",
     dept: "Banking & Insurance",
     img: "degree-pics/sugandhi gupta.jpg",
+    qualification:"CMA, MMS, MCOM UGC NET -COMMERCE AND MANAGEMENT, SET- COMMERCE ",
+
     link: "sugandhi.html",
     expertise:"ACCOUNTING AND FINANCE",
     experience:"14 years "
@@ -219,9 +222,9 @@ const staffData = [
     name: "Mr. Nikhil Bagade",
     role: "Assistant Professor",
     dept: "Marathi",
-    qualification:"(M.A. Economics, SET, NET, Ph.D) 4 Years of Experience",
-    img: "degree-pics/Nishant Chavan.png",
-    experience:"1 Years",
+    qualification:"MA (MARATHI ), NET (UGC)",
+    img: "degree-pics/Nikhil Bagade.png",
+    experience:"2 Years",
     email:"nikhilb@sies.edu.in",
     expertise:"Dramatic Literature, Stylistics, Feminist Literature, Dalit Literature, Metropolitan Literature, Literary Criticism",
     link: "nikhil.html"
@@ -230,10 +233,10 @@ const staffData = [
     name: "Dr. Nishant Shyam Chavan",
     role: "Assistant Professor",
     dept: "Business Economics",
-    qualification:"MA (MARATHI ), NET (UGC) 3 Years of Experience",
-    img: "degree-pics/Nikhil Bagade.png",
+    qualification:"(M.A. Economics, SET, NET, Ph.D)",
+    img: "degree-pics/Nishant Chavan.png ",
     email:"nishantc@sies.edu.in",
-    experience:"2 Years",
+    experience:"1 Years",
     expertise:"Agricultural Economics,Macroeconomics and Monetary Economics,Environmental Economics and Law & Economics,Business Economics, Banking and International Economics",
     link: "nisshant.html"
   },
@@ -241,7 +244,7 @@ const staffData = [
     name: "Dr. Bhavana Shinde ",
     role: "Assistant Professor",
     dept: "Accountancy",
-    qualification:"M.com,SET (Commerce), Ph.D.(Accountancy),GDC&A,B.Ed, 6 Years of Experience",
+    qualification:"M.com,SET (Commerce), Ph.D.(Accountancy),GDC&A,B.Ed",
     img: "degree-pics/bhavana Shinde.jpeg",
     experience:"3 Years",
     email:"bhavanas@sies.edu.in",
@@ -249,10 +252,12 @@ const staffData = [
     link: "bhavana.html"
   },
   {
-    name: "Ms. Nirali Devendra Zala",
+    name: "Ms. Nirali Zala",
     role: "Assistant Professor",
     dept: "Hindi",
-    img: "degree-pics/Nirali Devendra Zala.jpg",
+    qualification:"MA (Hindi), M.Ed, SET (Hindi)",
+
+    img: "degree-pics/Nirali Devendra Zala.png",
     link: "nirali.html",
     experience:"2 Year",
     expertise:"Hindi"
@@ -261,7 +266,7 @@ const staffData = [
     name: "Ms. Sonali Balkrishna Garule",
     role: "Assistant Professor",
     dept: "Business Law",
-    qualification:" LL.B, LL.M, NET (LAW), SET(LAW), MCom, SET(Comm), MA Sociology, SET(Sociology), MBA, DTL, DLL&LW, GDC&A, DCIPRL, 16 Years of Experience",
+    qualification:"  LL.B, LL.M, NET (LAW), SET(LAW), MCom, SET(Comm), MA Sociology, SET(Sociology), MBA, DTL, DLL&LW, GDC&A, DCIPRL",
     img: "degree-pics/sonali.jpg",
     email:"sonalig@sies.edu.in ",
     experience:"1 Year",
@@ -271,10 +276,10 @@ const staffData = [
     name: "Mr. Atish Prakash Waghchaure ",
     role: "Assistant Professor",
     dept: "Master of Commerce (MCom)",
-    qualification:"MCom, NET(UGC), MBA(Finance) 5 Years of Experience",
+    qualification:"MCom,NET(UGC),MBA(Finance)",
     img: "degree-pics/atish waghchaure.png",
     email:"atishw@sies.edu.in",
-    experience:" ",
+    experience:"3 months  ",
     expertise:"Accountancy, Taxation"
   },
   {
@@ -334,9 +339,10 @@ const staffData = [
   },
 
   {
-    name: "Dr. Harini C.",
+    name: "Harini Nambiar",
     role: "Assistant Professor",
     dept: "Industrial Psychology",
+    qualification:"MSc (Psychology), MBA (HRM), PG DIP IN IR&LL, NET(UGC), PhD (Psychology)",
     img: "degree-pics/Harini C..jpg",
     experience:"11 Years",
     expertise:"Industrial Psychology",
@@ -358,6 +364,8 @@ const staffData = [
     experience:"11 Years",
     expertise:"IT, Security, Networking",
     img: "degree-pics/Mamta Dayanand Pandey.jpg",
+    experience:"11 Years",
+    expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "mamta.html"
   },
 
@@ -376,6 +384,8 @@ const staffData = [
     experience:"3 Years",
     expertise:"Mathematics",
     img: "degree-pics/Brijesh Goud.jpg",
+    experience:"3 Years",
+    expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "brijesh.html"
   },
 
@@ -457,7 +467,7 @@ const staffData = [
     name: "Ms. Esha Kargutkar",
     role: "Assistant Professor",
     dept: "Yoga Education",
-    qualification:"MA philosophy (Specialisation in yoga), UGC NET , Yoga 4 Years of Experience",
+    qualification:"MA philosophy (Specialisation in yoga), UGC NET Yoga",
     img: "degree-pics/Esha.png",
     email:"eshak@sies.edu.in",
     experience:" ",
