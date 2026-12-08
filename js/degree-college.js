@@ -66,11 +66,63 @@ const staffData = [
   },
 
   {
+    name: "Pranit Hile ",
+    role: "Assistant Professor",
+    dept: "Accounting & Finance",
+    qualification:"Mcom, NET and SET in Commerce ",
+    experience:"5 Months ",
+    expertise:"Accountancy",
+    email:"pranith@sies.edu.in",
+    img: "img/Pranit Hile.jpg",
+    link: ""
+  },
+
+   {
+    name: "Mr.Akshay G.Bhoir",
+    role: "Assistant Professor",
+    dept: "Accounting & Finance",
+    qualification:"Mcom, NET and SET in Commerce ",
+    experience:"5 Months ",
+    expertise:"Accountancy",
+    email:"akshayb@ascs.sies.edu.in",
+    img: "img/Mr.Akshay G.Bhoir.jpeg",
+    link: ""
+  },
+
+  {
+    name: "Mohammed Gaus Ansari",
+    role: "Assistant Professor",
+    dept: "Enviromental Studies",
+    qualification:"MBA(HR),MCom Management,UGC-NET ",
+    experience:" ",
+    expertise:"Management",
+    email:"gausa@sies.edu.in",
+    img: "img/Mohammed Ansari.jpeg",
+    link: ""
+  },
+  
+   {
+    name: "Saurabh Chandrakant Lad",
+    role: "Assistant Professor",
+    dept: "Information Technology (IT)/ Artificial Intelligence (AI)",
+    qualification:"M.Com., SET ",
+    experience:" ",
+    expertise:"finance and management",
+    email:"saurabhl@sies.edu.in",
+    img: "img/Saurabh Chandrakant Lad.jpg",
+    link: ""
+  },
+
+  {
     name: "Mr. Aniket Mahendra Swaraj",
     role: "Assistant Professor",
-    dept: "BACHELOR OF MANAGEMENT STUDIES (BMS)",
+    dept: "Bachelor of Management Studies (BMS)",
+    qualification:"M. Phil, MPM, LLB, B. Sc., UGC-NET, DHRM (NMIMS) ",
+    experience:"14 Years",
+    email:"anikets@sies.edu.in",
+    expertise:"Dramatic Literature, Stylistics,r",
     img: "degree-pics/aniket mahendra.jpg",
-    link: "aniket.html"
+    link: ""
   },
 
   {
@@ -82,10 +134,13 @@ const staffData = [
   },
 
   {
-    name: "Ms. Fleur Fernandes",
+    name: "Mrs. Fleur Mario Fernandes",
     role: "Assistant Professor",
     dept: "BACHELOR OF MANAGEMENT STUDIES (BMS)",
-    img: "degree-pics/fleur fernandes.jpg",
+    experience:"11 Years",
+    email:"nikhilb@sies.edu.in",
+    expertise:"Dramatic Literature, Stylistics,r",
+    img: "degree-pics/Fleur Fernandes.jpg",
     link: "fleur.html"
   },
 
@@ -154,6 +209,8 @@ const staffData = [
     name: "Dr. Swati Suryanarayanan Iyer",
     role: "Assistant Professor",
     dept: "COMMERCE",
+    expertise:"Commerce and Management ",
+    experience:"10 Years",
     img: "degree-pics/Swati Suryanarayanan Iyer.jpg",
     link: "swati.html"
   },
@@ -240,6 +297,7 @@ const staffData = [
     name: "Dr. Priti Divyesh Thakkar",
     role: "Vice Principal and Associate Professor",
     dept: "Environmental Studies",
+    experience:"15 Years",
     qualification:"Ph.D (Geography), M.A., SET, 21 Years of Experience.",
     expertise:"Environmental Studies Tourism Disaster Management Geography ",
     img: "degree-pics/Priti Divyesh Thakkar.jpg",
@@ -266,9 +324,11 @@ const staffData = [
   },
 
   {
-    name: "Mr. Rohan R. Chogale",
+    name: "Mr. Rohan Ravindra Chogale",
     role: "Assistant Professor",
     dept: "Financial Markets",
+    experience:"3 Years",
+    expertise:"Accountancy and Finance",
     img: "degree-pics/Rohan R. Chogale.jpg",
     link: "rohan.html"
   },
@@ -295,6 +355,8 @@ const staffData = [
     name: "Ms. Mamta Dayanand Pandey",
     role: "Assistant Professor",
     dept: "IT / AI",
+    experience:"11 Years",
+    expertise:"IT, Security, Networking",
     img: "degree-pics/Mamta Dayanand Pandey.jpg",
     link: "mamta.html"
   },
@@ -308,9 +370,11 @@ const staffData = [
   },
 
   {
-    name: "Mr. Brijesh Goud",
+    name: "Mr. Brijesh Shivkumar Goud",
     role: "Assistant Professor",
     dept: "IT / AI",
+    experience:"3 Years",
+    expertise:"Mathematics",
     img: "degree-pics/Brijesh Goud.jpg",
     link: "brijesh.html"
   },
@@ -332,10 +396,11 @@ const staffData = [
   },
 
   {
-    name: "Ms. Amreen Kazi",
+    name: "Amreen Zainuddin Kazi",
     role: "Assistant Professor",
     dept: "IT / AI",
     img: "degree-pics/Amreen Kazi.jpg",
+     experience:"2 years",
     expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "amreen.html"
 
@@ -345,11 +410,17 @@ const staffData = [
     name: "Udaya Selvan Nadar",
     role: "Lecturer",
     dept: "IT / AI",
+    experience:"",
+    qualification:"MSC IT ",
+    email:"udayan@sies.edu.in",
     img: "degree-pics/Udaya Nadar.jpeg",
     expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
     link: ""
 
   },
+
+ 
+
 
   {
     name: "Ms. Sangeeta Vinay Kore",
