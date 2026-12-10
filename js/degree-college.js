@@ -350,17 +350,6 @@ const staffData = [
   },
 
   {
-    name: "Ms. Bhavini Deepak Shah",
-    role: "Assistant Professor",
-    dept: "IT / AI",
-    qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
-    email:"bhavinis@sies.edu.in",
-    img: "degree-pics/Bhavini Deepak Shah.jpeg",
-     expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
-    link: "bhavini.html"
-  },
-
-  {
     name: "Ms. Mamta Dayanand Pandey",
     role: "Assistant Professor",
     dept: "IT / AI",
@@ -431,6 +420,17 @@ const staffData = [
     expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
     link: ""
 
+  },
+  
+{
+    name: "Ms. Bhavini Deepak Shah",
+    role: "Assistant Professor",
+    dept: "IT / AI",
+    qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
+    email:"bhavinis@sies.edu.in",
+    img: "degree-pics/Bhavini Deepak Shah.jpeg",
+    expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
+    link: "bhavini.html"
   },
 
  
