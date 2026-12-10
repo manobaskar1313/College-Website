@@ -370,9 +370,12 @@ const staffData = [
   },
 
   {
-    name: "Ms. Varsha Dhanawade",
-    role: "Assistant Professor & HOD of Artificial Intelligence",
+    name: "Varsha Umesh Dhanawade",
+    role: "Assistant Professor ",
+    qualification:"UG(Computer Science), PG(Information Technology), NET In Computer Science And Applications, Pursuing Ph.D. (Computer Science)",
     dept: "IT / AI",
+    expertise:"IT, Data Science, AI, ML, DL",
+    experience:"11",
     img: "degree-pics/Varsha Dhanawade.jpg",
     link: "varsha.html"
   },
