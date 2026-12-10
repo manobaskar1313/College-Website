@@ -352,7 +352,7 @@ const staffData = [
   {
     name: "Ms. Bhavini Deepak Shah",
     role: "Assistant Professor",
-    dept: "Information Technology (IT)/ Artificial Intelligence (AI)",
+    dept: "IT / AI",
     qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
     email:"bhavinis@sies.edu.in",
     img: "degree-pics/Bhavini Deepak Shah.jpeg",
