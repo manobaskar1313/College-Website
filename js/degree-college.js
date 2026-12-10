@@ -350,10 +350,13 @@ const staffData = [
   },
 
   {
-    name: "Mrs. Bhavini Deepak Shah",
-    role: "Assistant Professor & HOD of Department",
-    dept: "IT / AI",
+    name: "Ms. Bhavini Deepak Shah",
+    role: "Assistant Professor",
+    dept: "Information Technology (IT)/ Artificial Intelligence (AI)",
+    qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
+    email:"bhavinis@sies.edu.in",
     img: "degree-pics/Bhavini Deepak Shah.jpeg",
+     expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
     link: "bhavini.html"
   },
 
@@ -364,7 +367,6 @@ const staffData = [
     experience:"11 Years",
     expertise:"IT, Security, Networking",
     img: "degree-pics/Mamta Dayanand Pandey.jpg",
-    experience:"11 Years",
     expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "mamta.html"
   },
@@ -381,7 +383,6 @@ const staffData = [
     name: "Mr. Brijesh Shivkumar Goud",
     role: "Assistant Professor",
     dept: "IT / AI",
-    experience:"3 Years",
     expertise:"Mathematics",
     img: "degree-pics/Brijesh Goud.jpg",
     experience:"3 Years",
