@@ -20,6 +20,7 @@ const staffData = [
     name: "Dr. CS Charul Yogesh Patel",
     role: "Assistant Professor",
     qualification: "Ph.D (Comm), FCS, MCom, SET" ,
+    
     dept: "Accountancy",
     img: "degree-pics/charul patel.jpg",
     link: "charul.html",
@@ -421,7 +422,7 @@ const staffData = [
     link: ""
 
   },
-  
+
 {
     name: "Ms. Bhavini Deepak Shah",
     role: "Assistant Professor",
@@ -430,7 +431,9 @@ const staffData = [
     email:"bhavinis@sies.edu.in",
     img: "degree-pics/Bhavini Deepak Shah.jpeg",
     expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
+    experience:"16 years",
     link: "bhavini.html"
+    
   },
 
  
