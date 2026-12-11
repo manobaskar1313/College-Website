@@ -421,17 +421,19 @@ const staffData = [
     link: ""
 
   },
-  
+
 {
     name: "Ms. Bhavini Deepak Shah",
     role: "Assistant Professor",
     dept: "IT / AI",
     qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
     email:"bhavinis@sies.edu.in",
+    resume:"resume/Bhavini_CV_website - Bhavini Shah.pdf",
     img: "degree-pics/Bhavini Deepak Shah.jpeg",
     expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
+    experience:"16 years",
     link: "bhavini.html"
-  },
+    },
 
  
 
@@ -500,6 +502,7 @@ async function getStaffDetails(staff) {
     role: staff.role || "",
     qualification: "",
     email: "",
+    resume:"",
     experience: "",
     expertise: ""
   };
@@ -675,6 +678,7 @@ async function loadStaffData() {
     role: staff.role || details.role,
     qualification: staff.qualification || details.qualification,
     email: staff.email || details.email,
+    resume: staff.resume || details.resume || "",
     experience: staff.experience || details.experience,
     expertise: staff.expertise || details.expertise || ""
 }))
