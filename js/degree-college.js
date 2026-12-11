@@ -22,6 +22,7 @@ const staffData = [
     qualification: "Ph.D (Comm), FCS, MCom, SET" ,
     dept: "Accountancy",
     img: "degree-pics/charul patel.jpg",
+    resume: "resume/Dr. CS Charul Patel.pdf",
     link: "charul.html",
     experience :"21 Years",
     expertise: "Accountancy, Finance and Taxation"
@@ -418,6 +419,7 @@ const staffData = [
     email:"udayan@sies.edu.in",
     img: "degree-pics/Udaya Nadar.jpeg",
     expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
+
     link: ""
 
   },
@@ -679,6 +681,10 @@ async function loadStaffData() {
     qualification: staff.qualification || details.qualification,
     email: staff.email || details.email,
     resume: staff.resume || details.resume || "",
+<<<<<<< HEAD
+=======
+
+>>>>>>> fe607e40db58d848eac431427d72348583990728
     experience: staff.experience || details.experience,
     expertise: staff.expertise || details.expertise || ""
 }))
@@ -888,7 +894,27 @@ function displayStaff(data) {
                             </strong>
 
                             ${staff.email || ""}
+                            
                         </p>
+
+                        ${
+    staff.resume
+    ? `<p style="
+          margin:0 0 3px 0;
+          padding:0;
+          font-size:17px;
+          line-height:1.4;
+          color:#444444;
+      ">
+          <a href="${staff.resume}"
+             target="_blank"
+             rel="noopener noreferrer"
+             style="color:#007bff; text-decoration:underline; font-weight:bold;">
+             Resume
+          </a>
+       </p>`
+    : ""
+}
 
                     </div>
 
