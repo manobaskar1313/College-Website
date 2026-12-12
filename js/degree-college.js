@@ -151,7 +151,7 @@ const staffData = [
     email:"fleurd@sies.edu.in",
     resume: "resume/Fleur Fernandes.pdf",
     expertise:"Dramatic Literature, Stylistics,r",
-    img: "degree-pics/fleur fernandes.jpg",
+    img: "img/fleur fernandes.jpg",
     link: "fleur.html"
   },
 
