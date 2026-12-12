@@ -1,20 +1,8 @@
 const staffData = [
 
-  {
-    name: "Dr. Shanti Suresh",
-    role: "",
-    dept: "Principal",
-    img: "degree-pics/shanti suresh.jpg",
-    link: "shanti.html"
-  },
+ 
 
-  {
-    name: "CA Mr. Prasanna Madhusudan Tambe",
-    role: "",
-    dept: "Accountancy",
-    img: "degree-pics/prasanna tambe.png",
-    link: "prasannatambe.html"
-  },
+  
 
   {
     name: "Dr. CS Charul Yogesh Patel",
@@ -307,13 +295,7 @@ const staffData = [
     link: "jeyakumari.html"
   },
 
-  {
-    name: "Ms. Virati Visariya",
-    role: "",
-    dept: "English",
-    img: "degree-pics/Virati Visariya.png",
-    link: "virati.html"
-  },
+  
 
   {
     name: "Dr. Priti Divyesh Thakkar",
@@ -465,13 +447,7 @@ const staffData = [
  
 
 
-  {
-    name: "Ms. Sangeeta Vinay Kore",
-    role: "Vice Principal (SFC)",
-    dept: "Mathematics & Statistics",
-    img: "degree-pics/Sangeeta Vinay Kore.png",
-    link: "sangeeta.html"
-  },
+  
 
   {
     name: "Mr. Amit Navneetlal Khatri",
