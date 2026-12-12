@@ -22,6 +22,7 @@ const staffData = [
     qualification: "Ph.D (Comm), FCS, MCom, SET" ,
     
     dept: "Accountancy",
+    resume: "resume/Dr. CS Charul Patel.pdf",
     img: "degree-pics/charul patel.jpg",
     link: "charul.html",
     experience :"21 Years",
@@ -888,6 +889,22 @@ function displayStaff(data) {
 
                             ${staff.email || ""}
                         </p>
+                        ${staff.resume ? `
+<p style="
+    margin:5px 0 0 0;
+    font-size:17px;
+    text-align:left;
+">
+    <strong>Resume:</strong>
+
+    <a href="${staff.resume}"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:#007bff; text-decoration:underline;">
+        View Resume
+    </a>
+</p>
+` : ""}
 
                     </div>
 
