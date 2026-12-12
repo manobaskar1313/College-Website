@@ -44,6 +44,7 @@ const staffData = [
     experience:"14 Years",
     expertise:"Finamcial Accountancy,  Taxation,  Cost Accounting, Management Accounting,  Finance, Auditing ",
     dept: "Accounting & Finance",
+    resume:"resume/CA (Dr) Chandrashekhar Ashok Sawant.pdf",
     img: "degree-pics/chandrashekhar ashok.jpg",
     link: "chandrashekhar.html",
 
@@ -88,6 +89,7 @@ const staffData = [
     experience:"5 Months ",
     expertise:"Accountancy",
     email:"akshayb@ascs.sies.edu.in",
+    resume: "resume/Akshay Bhoir.pdf",
     img: "img/Mr.Akshay G.Bhoir.jpeg",
     link: ""
   },
@@ -123,6 +125,7 @@ const staffData = [
     qualification:"M. Phil, MPM, LLB, B. Sc., UGC-NET, DHRM (NMIMS) ",
     experience:"14 Years",
     email:"anikets@sies.edu.in",
+    resume:"resume/Aniket Swaraj.pdf",
     expertise:"Dramatic Literature, Stylistics,r",
     img: "degree-pics/aniket mahendra.jpg",
     link: ""
@@ -239,6 +242,7 @@ const staffData = [
     img: "degree-pics/Nishant Chavan.png ",
     email:"nishantc@sies.edu.in",
     experience:"1 Years",
+    resume:"resume/Dr.Nishant Chavan.pdf",
     expertise:"Agricultural Economics,Macroeconomics and Monetary Economics,Environmental Economics and Law & Economics,Business Economics, Banking and International Economics",
     link: "nisshant.html"
   },
@@ -250,6 +254,7 @@ const staffData = [
     img: "degree-pics/bhavana Shinde.jpeg",
     experience:"3 Years",
     email:"bhavanas@sies.edu.in",
+    resume:"resume/bhavana Shinde.pdf",
     expertise:"Accountancy",
     link: "bhavana.html"
   },
@@ -281,6 +286,7 @@ const staffData = [
     qualification:"MCom,NET(UGC),MBA(Finance)",
     img: "degree-pics/atish waghchaure.png",
     email:"atishw@sies.edu.in",
+    resume:"resume/atish waghchaure.pdf",
     experience:"3 months  ",
     expertise:"Accountancy, Taxation"
   },
@@ -308,6 +314,7 @@ const staffData = [
     qualification:"Ph.D (Geography), M.A., SET, 21 Years of Experience.",
     expertise:"Environmental Studies Tourism Disaster Management Geography ",
     img: "degree-pics/Priti Divyesh Thakkar.jpg",
+    resume:"resume/Dr. PRITI THAKKAR.pdf",
     link: "priti.html"
   },
 
@@ -326,6 +333,7 @@ const staffData = [
     qualification:"Ph.D.(Commerce and Management),  M.Com, NET (UGC),MFM, B.Ed, 25 Years of Experience.",
     experience:"12 Years",
     expertise:"Management and Finance",
+    resume:"resume/Dr. Falguni Mathews.pdf",
     img: "degree-pics/Falguni Gilroy Mathews.jpg",
     link: "falguni.html"
   },
@@ -379,6 +387,7 @@ const staffData = [
     dept: "IT / AI",
     expertise:"Mathematics",
     img: "degree-pics/Brijesh Goud.jpg",
+    resume:"resume/brijesh goud.pdf",
     experience:"3 Years",
     expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "brijesh.html"
@@ -405,6 +414,7 @@ const staffData = [
     role: "Assistant Professor",
     dept: "IT / AI",
     img: "degree-pics/Amreen Kazi.jpg",
+    resume:"resume/Amreen Kazi.pdf",
      experience:"2 years",
     expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
     link: "amreen.html"
@@ -430,6 +440,7 @@ const staffData = [
     dept: "IT / AI",
     qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
     email:"bhavinis@sies.edu.in",
+    resume:"resume/Bhavini Shah.pdf",
     img: "degree-pics/Bhavini Deepak Shah.jpeg",
     expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
     experience:"16 years",
@@ -478,6 +489,7 @@ const staffData = [
     qualification:"MA philosophy (Specialisation in yoga), UGC NET Yoga",
     img: "degree-pics/Esha.png",
     email:"eshak@sies.edu.in",
+    resume:"resume/Esha Kargutkar.pdf",
     experience:" ",
     expertise:"Yoga"
   }
