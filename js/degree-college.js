@@ -7,6 +7,18 @@ const staffData = [
     img: "degree-pics/shanti suresh.jpg",
     link: "shanti.html"
   },
+  {
+    name: "Prof. Dr. Kishori Bhagat",
+    role: "Principal",
+    dept: "Principal",
+    qualification:"MCom. MPhil. NET(UGC). MBA(Marketing). Ph.D. (Commerce). Ph.D. (Management Studies)",
+    experience:"24 Years",
+    email:"kishoribhagat@rediffmail.com",
+    resume:"",
+    expertise:"Management. Marketing. HR",
+    img: "",
+    link: ""
+  },
 
   {
     name: "CA Mr. Prasanna Madhusudan Tambe",
