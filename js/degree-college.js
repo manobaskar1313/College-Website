@@ -6,11 +6,11 @@ const staffData = [
     role: "Principal",
     dept: "Principal",
     qualification:"MCom. MPhil. NET(UGC). MBA(Marketing). Ph.D. (Commerce). Ph.D. (Management Studies)",
-    experience:"24 Years",
-    email:"kishoribhagat@rediffmail.com",
+    experience:"",
+    email:"",
     resume:"",
     expertise:"Management. Marketing. HR",
-    img: "",
+    img: "degree-pics/Kishori Bhagat.jpeg",
     link: ""
   },
 
