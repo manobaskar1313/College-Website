@@ -109,18 +109,7 @@ const staffData = [
     link: ""
   },
   
-   {
-    name: "Saurabh Chandrakant Lad",
-    role: "Assistant Professor",
-    dept: "Information Technology (IT)/ Artificial Intelligence (AI)",
-    qualification:"M.Com., SET ",
-    experience:" ",
-    resume: "resume/SAURABH CHANDRAKANT LAD.pdf",
-    expertise:"finance and management",
-    email:"saurabhl@sies.edu.in",
-    img: "img/Saurabh Chandrakant Lad.jpg",
-    link: ""
-  },
+   
 
   {
     name: "Mr. Aniket Mahendra Swaraj",
@@ -167,6 +156,10 @@ const staffData = [
     name: "Ms. Shreya Mahendra Patil",
     role: "Assistant Professor",
     dept: "BACHELOR OF MANAGEMENT STUDIES (BMS)",
+    qualification:"M.Com (Business Management), B.Com, Advance Diploma in German, MH (SET)",
+    experience:"3 years",
+    resume:"resume/SHREYA PATIL.pdf",
+    expertise:"Commerce and Management ",
     img: "degree-pics/shreya patil.bmp",
     link: "shreya.html"
   },
@@ -322,10 +315,15 @@ const staffData = [
   },
 
   {
-    name: "Mr. Abhijeet Bhosale",
-    role: "Head of Department",
+    name: "Abhijit Sunder Bhosale",
+    role: "Assistant Professor",
     dept: "Financial Markets",
-    img: "degree-pics/Abhijeit Bhosale.png",
+    experience:"13",
+    expertise:"Finance",
+
+    resume:"resume/Abhijit Bhosale.pdf",
+    qualification:"MMS (Finance), M.Com, PGDFM, MBA (Finance), NET (Management), SET (Management)",
+    img: "degree-pics/Abhijit Bhosale.jpg",
     link: "abhijeit.html"
   },
 
@@ -363,19 +361,19 @@ const staffData = [
     expertise:"Industrial Psychology",
     link: "harini.html"
   },
-
   {
-    name: "Ms. Mamta Dayanand Pandey",
+    name: "Ms. Bhavini Deepak Shah",
     role: "Assistant Professor",
     dept: "IT / AI",
-    experience:"11 Years",
-    resume: "resume/Mamta Pandey.pdf",
-    expertise:"IT, Security, Networking",
-    img: "degree-pics/Mamta Dayanand Pandey.jpg",
-    expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
-    link: "mamta.html"
+    qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
+    email:"bhavinis@sies.edu.in",
+    resume:"resume/Bhavini Shah.pdf",
+    img: "degree-pics/Bhavini Deepak Shah.jpeg",
+    expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
+    experience:"16 years",
+    link: "bhavini.html"
+    
   },
-
   {
     name: "Varsha Umesh Dhanawade",
     role: "Assistant Professor ",
@@ -383,39 +381,23 @@ const staffData = [
     dept: "IT / AI",
     resume: "resume/Varsha_Dhanawade.pdf",
     expertise:"IT, Data Science, AI, ML, DL",
-    experience:"11",
+    experience:"11 years",
     img: "degree-pics/Varsha Dhanawade.jpg",
     link: "varsha.html"
   },
 
   {
-    name: "Mr. Brijesh Shivkumar Goud",
+    name: "Ms. Mamta Dayanand Pandey",
     role: "Assistant Professor",
+    qualification:"MScIT, NTA NET",
     dept: "IT / AI",
-    expertise:"Mathematics",
-    img: "degree-pics/Brijesh Goud.jpg",
-    resume:"resume/brijesh goud.pdf",
-    experience:"3 Years",
-    expertise: "Information Technology (IT)/ Artificial Intelligence (AI)",
-    link: "brijesh.html"
+    experience:"11 years",
+    resume: "resume/Mamta Pandey.pdf",
+    expertise:"IT, Security, Networking",
+    img: "degree-pics/Mamta Dayanand Pandey.jpg",
+    
+    link: "mamta.html"
   },
-
-  {
-    name: "Ms. Palak Pandya",
-    role: "Assistant Professor",
-    dept: "IT / AI",
-    img: "degree-pics/Palak Pandya.jpg",
-    link: "palak.html"
-  },
-
-  {
-    name: "Ms. Renuka Achary",
-    role: "",
-    dept: "IT / AI",
-    img: "degree-pics/Renuka Achary.jpg",
-    link: "renuka.html"
-  },
-
   {
     name: "Amreen Zainuddin Kazi",
     role: "Assistant Professor",
@@ -423,10 +405,61 @@ const staffData = [
     img: "degree-pics/Amreen Kazi.jpg",
     resume:"resume/Amreen Kazi.pdf",
      experience:"2 years",
-    expertise:"Information Technology (IT)/ Artificial Intelligence (AI)",
+     qualification:"NET in Computer Applications (UGC), M.Sc. in Data Science, B.Sc. in IT",
+     
+    expertise:"IT, Data Science, AI, ML",
     link: "amreen.html"
 
   },
+
+  
+
+  {
+    name: "Mr. Brijesh Shivkumar Goud",
+    role: "Assistant Professor",
+    dept: "IT / AI",
+    expertise:"Mathematics",
+    img: "degree-pics/Brijesh Goud.jpg",
+    qualification:"M.Sc (Mathematics), MH-SET, CSIR- NET, JRF (AIR-57), GATE-2022(AIR-1007), GATE-2023(AIR-425)",
+    resume:"resume/brijesh goud.pdf",
+    experience:"3 years",
+   
+    link: "brijesh.html"
+  },
+/*
+  {
+    name: "Ms. Palak Pandya",
+    role: "Assistant Professor",
+    dept: "IT / AI",
+    img: "degree-pics/Palak Pandya.jpg",
+    link: "palak.html"
+  },*/
+
+  {
+    name: "Ms. Renuka Saravana Muthu Achary",
+    role: "Lecturer",
+    dept: "IT / AI",
+    qualification:"MSc(IT)",
+    email:"Renukaa@sies.edu.in",
+    expertise:"IT,DS,AI,ETHICAL HACKING,DIGITAL FORENSICS",
+    experience:"6 years",
+    resume:"resume/Renuka Achary.pdf",
+    img: "degree-pics/RenukaAchary.jpg",
+    link: "renuka.html"
+  },
+{
+    name: "Saurabh Chandrakant Lad",
+    role: "Assistant Professor",
+    dept: "IT / AI",
+    qualification:"M.Com., SET ",
+    experience:" ",
+    resume: "resume/SAURABH CHANDRAKANT LAD.pdf",
+    expertise:"finance and management",
+    email:"saurabhl@sies.edu.in",
+    img: "img/Saurabh Chandrakant Lad.jpg",
+    link: ""
+  },
+  
 
   {
     name: "Udaya Selvan Nadar",
@@ -442,19 +475,7 @@ const staffData = [
 
   },
 
-{
-    name: "Ms. Bhavini Deepak Shah",
-    role: "Assistant Professor",
-    dept: "IT / AI",
-    qualification:"MSc (Computer Science), NET(UGC), SET(UGC) ",
-    email:"bhavinis@sies.edu.in",
-    resume:"resume/Bhavini Shah.pdf",
-    img: "degree-pics/Bhavini Deepak Shah.jpeg",
-    expertise: " IT, Computer Science, Database Management, Data Analysis, Artifical Intelligence",
-    experience:"16 years",
-    link: "bhavini.html"
-    
-  },
+
 
  
 
